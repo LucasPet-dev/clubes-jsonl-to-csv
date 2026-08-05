@@ -7,7 +7,25 @@ Processa um arquivo JSONL com dados de clubes de futebol e gera dois CSVs: `club
 - [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
 
 ## Como executar
-
+Primeiro
+```bash
+git clone https://github.com/LucasPet-dev/clubes-jsonl-to-csv
+```
+Segundo
+```bash
+cd clubes-jsonl-to-csv
+dir
+```
+Terceiro
+```bash
+cd DesafioBatch
+dir
+```
+Quarto (opcional)
+```bash
+dotnet run -- "sample_clubes (3) (1).jsonl"
+```
+Quinto
 ```bash
 dotnet run <caminho_arquivo_jsonl> [pasta_saida]
 ```
